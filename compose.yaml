@@ -1,5 +1,5 @@
 services:
-  python:
+  app:
     build: .
     restart: always
     tty: true

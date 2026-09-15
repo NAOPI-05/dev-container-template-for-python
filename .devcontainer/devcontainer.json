@@ -1,7 +1,7 @@
 {
     "name": "",
     "dockerComposeFile": "../compose.yaml",
-    "service": "python",
+    "service": "app",
     "workspaceFolder": "/",
 
     "customizations": {
